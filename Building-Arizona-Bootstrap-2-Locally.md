@@ -34,7 +34,7 @@ After opening a docker bash shell, you will be able to run `npm` commands to com
 | `npm run css-lint` | Run CSS lint check on your style changes. |
 | `exit` | Exit your bash command prompt | 
 
-*You can find a complete list of available npm commands in the [package.json](https://github.com/az-digital/arizona-bootstrap/blob/main/package.json) file.*
+*You can find a complete list of available npm commands in the [package.json](https://github.com/az-digital/arizona-bootstrap/blob/2.x/package.json) file.*
 
 ### CLI tips
 - Use two CLI windows (you’ll need two if you’re modifying any CSS or JS).
