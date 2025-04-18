@@ -38,7 +38,7 @@ After opening a docker bash shell, you will be able to run `npm` commands to com
 
 ### CLI tips
 - Use two CLI windows (you’ll need two if you’re modifying any CSS or JS).
-- Expand your Terminal window as wide as you can on your screen, so that when you’re looking at Docker info/output the text isn’t wrapping. If text is wrapping in the Terminal window, it’s easy to mistake the Container ID for the Image ID.
+- Expand your CLI window as wide as you can on your screen, so that when you’re looking at Docker info/output the text isn’t wrapping. If text is wrapping in the CLI window, it’s easy to mistake the Container ID for the Image ID.
 
 ## Building Bootstrap locally
 
@@ -60,15 +60,15 @@ Watching for changes in /arizona-bootstrap-src/{dist,package.json,site}
 Watching for config changes in /arizona-bootstrap-src/config.yml
 Environment: "development"
 Serving pages from memory
-Web Server is available at httos://localhost:9001/ (bind address 0.0.0.0)
+Web Server is available at https://localhost:9001/ (bind address 0.0.0.0)
 Press Ctrl + C to stop
 ```
 
-4. Copy the localhost URL the output provides and paste it into a browser window. If everything worked correctly, you should see a local copy of the docs site.
+4. Copy the localhost URL the output provides and paste it into a browser window. If everything worked correctly, you should see a functioning copy of the docs site.
 
 ### Debugging
-If you run into troubles with your local build not working or building properly (you don’t get the output illustrated in the [Process/Steps section](https://docs.google.com/document/d/1AOFDE2XSRCve8Zm0d5K89oER1Kb7Qm97os9mXnGRYZc/edit?userstoinvite=djcelaya%40arizona.edu&sharingaction=manageaccess&role=writer#heading=h.7gj35uh6xv63)), you can try the following debugging steps:
-- Pull in from main, or delete your current copy of AZBS and get a fresh clone
+If you run into troubles with your local build not working or building properly (you don’t get the output illustrated in the "Process/Steps" section, you can try the following debugging steps:
+- Ensure you're synced with the latest upstream changes, or delete your current copy of AZBS and get a fresh clone
 - Restart Docker
 - Delete the `package-lock.json` file and run the `scripts/build-container.sh` command again.
 
