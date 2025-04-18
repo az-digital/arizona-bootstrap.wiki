@@ -67,8 +67,8 @@ Press Ctrl + C to stop
 4. Copy the localhost URL the output provides and paste it into a browser window. If everything worked correctly, you should see a functioning copy of the docs site.
 
 ### Debugging
-If you run into troubles with your local build not working or building properly (you don’t get the output illustrated in the "Process/Steps" section, you can try the following debugging steps:
-- Ensure you're synced with the latest upstream changes, or delete your current copy of AZBS and get a fresh clone
+If you run into troubles with your local build not working or building properly (you don’t get the output illustrated in the "Process/Steps" section), you can try the following debugging steps:
+- Ensure you're synced with the latest upstream changes, or delete your local copy of AZBS and get a fresh clone
 - Restart Docker
 - Delete the `package-lock.json` file and run the `scripts/build-container.sh` command again.
 
