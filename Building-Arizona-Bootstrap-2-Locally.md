@@ -73,11 +73,13 @@ If you run into troubles with your local build not working or building properly 
 - Delete the `package-lock.json` file and run the `scripts/build-container.sh` command again.
 
 ## Committing your changes
-- If your `package-lock.json` file has changes, commit them.
-- Ensure assets compile (CSS) before you commit your changes, if you modified any SCSS files. These are the files that should be been re-compiled upon a SCSS change:
+- You should run `npm run css-lint` prior to committing your changes, to save yourself time (GitHub will not build your review site if there are any lint errors).
+- Ensure assets compile (CSS) before you commit your changes (if you modified any SCSS files). These are the files that should have been re-compiled upon a SCSS change:
    - .css
    - .css.map
    - .min.css
    - .min.css.map
+- If your `package-lock.json` file has changes, include them in your commit.
+
 
 
