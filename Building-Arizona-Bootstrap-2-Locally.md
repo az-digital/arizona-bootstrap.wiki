@@ -42,7 +42,45 @@ After opening a docker bash shell, you will be able to run `npm` commands to com
 
 ## Building Bootstrap locally
 
-### Process/steps
+### Setup local dev environment
+
+1. Navigate to local dev folder location
+    
+    ```
+    cd LocalDev/arizona_bootstrap
+    ```
+    
+2. Clone `arizona_bootstrap` main branch into new folder
+    
+    ```
+    git clone https://github.com/az-digital/arizona_bootstrap.git 2132
+    ```
+    
+    *2132 = location of new folder*
+    
+3. Navigate into new folder
+    
+    ```
+    cd 2132
+    ```
+    
+4. Create new git branch 
+    
+    ```
+    git checkout -b issue/2132
+    ```
+    
+    OR checkout an existing branch
+    
+    ```
+    git checkout issue/2132
+    ```
+    
+5. File > Add folder to workspace
+    1. Select folder that was just created in LocalDev > arizona_bootstrap
+
+
+### Work on issue
 1. Create a branch to work off of and switch to it.
    - Branch off of the `2.x` branch if you want to modify the Bootstrap 4.x version of AZ Bootstrap.
 2. Launch Docker (or Docker Desktop).
