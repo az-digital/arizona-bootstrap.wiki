@@ -50,10 +50,10 @@ After opening a docker bash shell, you will be able to run `npm` commands to com
     cd LocalDev/arizona_bootstrap
     ```
     
-2. Clone `arizona_bootstrap` main branch into new folder
+2. Clone `arizona-bootstrap` main branch into new folder
     
     ```
-    git clone https://github.com/az-digital/arizona_bootstrap.git 2132
+    git clone https://github.com/az-digital/arizona-bootstrap.git 2132
     ```
     
     *2132 = location of new folder*
