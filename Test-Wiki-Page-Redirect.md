@@ -1,0 +1,1 @@
+This page is just for testing if a title change will create a redirect.
