@@ -1,5 +1,5 @@
 ### Overview
-Move dist files in local Arizona Bootstrap build to a local copy of Quickstart and change the Arizona Barrio theme settings to "Use AZBS packaged with QS." Overwrite these files locally to simulate the inclusion of AZBS changes.
+The overall strategy is to adjust the Arizona Barrio theme settings of a local Arizona Quickstart build to "Use local copy of AZ Bootstrap packaged with AZ Barrio". We then copy the dist files from a locally built Arizona Bootstrap PR branch into the location where Arizona Quickstart normally keeps its packaged copy of Arizona Bootstrap.
 
 1. Build the Arizona Bootstrap PR branch locally. You can use `scripts/build-container.sh`.
 2. In your Arizona Bootstrap project, locate the `dist/` directory.
