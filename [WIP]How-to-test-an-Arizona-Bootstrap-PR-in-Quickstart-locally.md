@@ -4,7 +4,7 @@ The overall strategy is to adjust the Arizona Barrio theme settings of a local A
 1. Build the Arizona Bootstrap PR branch locally. You can use `scripts/build-container.sh`.
 2. In your Arizona Bootstrap project, locate the `dist/` directory. Take note of this, we'll come back to it later.
 3. Build Arizona Quickstart locally in VS Code.
-4. In the AZQS VS Code project, open the Command palette and select "Dev Containers: Attach to running container..."
+4. In the AZQS VS Code project, open the Command palette and select "Dev Containers: Attach to running container...". See [Visual Studio Code integration](https://github.com/az-digital/az_quickstart/blob/main/CONTRIBUTING.md#visual-studio-code-integration) for more.
 5. Pick the one ending in "_appserver1". A new window should spawn.
 6. In the new VS Code window, go to File > Open Folder... and select "app".
 7. Now in the Explorer, go to `web/libraries/arizona-bootstrap/`. This is the version of Bootstrap that is packaged with AZ Barrio.
