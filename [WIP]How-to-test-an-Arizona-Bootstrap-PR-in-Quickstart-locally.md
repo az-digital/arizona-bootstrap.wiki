@@ -2,7 +2,7 @@
 The overall strategy is to adjust the Arizona Barrio theme settings of a local Arizona Quickstart build to "Use local copy of AZ Bootstrap packaged with AZ Barrio". We then copy the dist files from a locally built Arizona Bootstrap PR branch into the location where Arizona Quickstart normally keeps its packaged copy of Arizona Bootstrap.
 
 1. Build the Arizona Bootstrap PR branch locally. You can use `scripts/build-container.sh`.
-2. In your Arizona Bootstrap project, locate the `dist/` directory.
+2. In your Arizona Bootstrap project, locate the `dist/` directory. Take note of this, we'll come back to it later.
 3. Build Arizona Quickstart locally in VS Code.
 4. In the AZQS VS Code project, open the Command palette and select "Dev Containers: Attach to running container..."
 5. Pick the one ending in "_appserver1". A new window should spawn.
