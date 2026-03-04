@@ -14,4 +14,5 @@ The overall strategy is to adjust the Arizona Barrio theme settings of a local A
     - arizona-bootstrap.min.css
     - arizona-bootstrap.min.css.map
 9. Return to your original VS Code project for Arizona Quickstart and clear the caches. You can use `lando drush cr`.
+10. You should now see the BS changes in your local copy of AZQS.
 
