@@ -7,8 +7,7 @@
 
 ## Notes from making 5.2
 1. [Everything](https://github.com/orgs/az-digital/projects/286) was merged into a development branch 5.2.x.
-2. We created 5.1.8 from main during the development cycle of 5.2, so the branches had diverged.
-  - Because of this, we [merged main into 5.2 via a PR](https://github.com/az-digital/arizona-bootstrap/pull/2298). 5.2 is now up to date with main.
+2. We created 5.1.8 from main during the development cycle of 5.2, so the branches had diverged. Because of this, we [merged main into 5.2 via a PR](https://github.com/az-digital/arizona-bootstrap/pull/2298). 5.2 is now up to date with main.
 3. We created a local copy of 5.2.x and began [performing operations on the code base](https://github.com/az-digital/arizona-bootstrap/pull/2301) to rename the Bootstrap docs folder structure.
 ```
 git checkout -b prepare_for_5_2
